@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd docs/showcase && npm install --legacy-peer-deps && npm run build",
+  "outputDirectory": "docs/showcase/.next",
+  "installCommand": "cd docs/showcase && npm install --legacy-peer-deps",
+  "framework": "nextjs",
+  "rootDirectory": "docs/showcase"
+}
