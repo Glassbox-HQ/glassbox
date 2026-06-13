@@ -47,7 +47,7 @@ export default function Home() {
   }
 
   return (
-    <div className="min-h-screen" style={{ background: '#0a0a0b', color: '#f8fafc' }}>
+    <div className="min-h-screen" style={{ background: 'radial-gradient(ellipse at 50% 0%, #0d1a2e 0%, #080b12 60%, #06080f 100%)', color: '#f8fafc' }}>
       <Navbar />
 
       {/* Hero */}
